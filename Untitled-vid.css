@@ -1,0 +1,25 @@
+video{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+
+}
+.box{
+  display: flex;
+  flex-direction: row;
+}
+.cat{
+  overflow: visible;
+}
+.cat1{
+overflow: hidden;
+}
+.cat2{
+  overflow: scroll;
+}
+.p::first-letter{
+color: aqua;
+}
